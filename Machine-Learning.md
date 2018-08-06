@@ -1,4 +1,4 @@
-#What is Machine Learning?
+# What is Machine Learning?
 
 Machine Learning (ML) is a field of Computer Science that allows machines to make predictions about certain features of data from previously observed data. BMLF offers access to 3 basic ML models: Classification, Regression, and Clustering. In addition, it offers data reduction capabilities for improved efficiency.
 
