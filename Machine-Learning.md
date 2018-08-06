@@ -6,11 +6,11 @@ Machine Learning (ML) is a field of Computer Science that allows machines to mak
 
 Classification is the problem of identifying to which category of a given set a new observation belongs. BMLF offers several classification models listed below, which perform better in specific use cases.
 
-1. SVM: General purpose, very useful with the appropriate tweaks.
-2. Multi-Layer Perceptron (MLP): May perform better than the other algorithms on sufficiently large datasets. It is sensitive to feature scaling and data reduction.
-3. Gaussian Naive-Bayes (Gaussian NB): Intended for use on continuous (real-valued) data.
-4. Multinomial Naive-Bayes (Multinomnial NB): Intended for use when dataset consists of 'counts'.
-5. Bernoulli Naive-Bayes (Bernoulli NB): Intender for use when it matters whether an event has occurred or not (for example on boolean data).
+1. **SVM**: General purpose, very useful with the appropriate tweaks.
+2. **Multi-Layer Perceptron (MLP)**: May perform better than the other algorithms on sufficiently large datasets. It is sensitive to feature scaling and data reduction.
+3. **Gaussian Naive-Bayes (Gaussian NB)**: Intended for use on continuous (real-valued) data.
+4. **Multinomial Naive-Bayes (Multinomnial NB)**: Intended for use when dataset consists of 'counts'.
+5. **Bernoulli Naive-Bayes (Bernoulli NB)**: Intender for use when it matters whether an event has occurred or not (for example on boolean data).
 
 ## Regression
 
