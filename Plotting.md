@@ -1,6 +1,6 @@
 # Why bother?
 
-Plotting provides visual representations of data and allows us to better understand relationships between features and even to find non-trivial correlations. Creative plotting and proper interpretation of the resulting graphs is key to understanding both Machine Learning and Data Science.
+Plotting provides visual representations of data and allows us to better understand relationships between features and even to find non-trivial correlations. Creative plotting and proper interpretation of the resulting graphs are key to understanding both Machine Learning and Data Science.
 
 # BMLF
 
