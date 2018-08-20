@@ -1,3 +1,3 @@
-Welcome to the BMLF wiki!
+# Welcome to the BMLF Wiki!
 
-We are currently beginning development, but soon we will have more news for you. 
+In the following Wiki, you will find basic information about Machine Learning and information about how to use BMLF to learn about it and to apply it in practice.
