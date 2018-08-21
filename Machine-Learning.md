@@ -16,12 +16,12 @@ Classification is the problem of identifying to which category of a given set a 
 
 Regression or regression analysis is a set of statistical processes for estimating the relationships between variables. BMLF also offers several regression models, which are listed below with their intended use cases.
 
-1. **Linear**:
-2. **Elasticnet**:
-3. **ElasticnetCV**:
-4. **Bayes Ridge**:
-5. **Orthogonal**:
-6. **OrthogonalCV**:
+1. **Linear**: Intended for use when variables are linearly correlated.
+2. **Elasticnet**: Used for linear regression after L1 and L2 regularization. Usually, it is preferred to use elasticnet over Ridge or Lasso regressions.
+3. **ElasticnetCV**: Same as regular elasticnet but applies cross-validation to optimize the model.
+4. **Bayes Ridge**: Bayesian estimation on Ridge regression. This model may be used when some of the features are not relevant, when features are not highly correlated and even to perform feature selection.
+5. **OrthogonalMatchingPursuit**: 
+6. **OrthogonalMatchingPursuitCV**:
 7. **Theil**:
 8. **SGD**:
 9. **Perceptron**:
