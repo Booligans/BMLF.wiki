@@ -20,12 +20,12 @@ Regression or regression analysis is a set of statistical processes for estimati
 2. **Elasticnet**: Used for linear regression after L1 and L2 regularization. Usually, it is preferred to use elasticnet over Ridge or Lasso regressions.
 3. **ElasticnetCV**: Same as regular elasticnet but applies cross-validation to optimize the model.
 4. **Bayes Ridge**: Bayesian estimation on Ridge regression. This model may be used when some of the features are not relevant, when features are not highly correlated and even to perform feature selection.
-5. **OrthogonalMatchingPursuit**: 
-6. **OrthogonalMatchingPursuitCV**:
-7. **Theil**:
-8. **SGD**:
-9. **Perceptron**:
-10. **Passive-agressive**:
+5. **OrthogonalMatchingPursuit**: Regularized regression used as an alternative to Lasso or Elasticnet. It is somewhat sensitive to input data.
+6. **OrthogonalMatchingPursuitCV**: Same as regular OMP but applies cross-validation to optimize the model.
+7. **Theil**: Based on the Theil-Sen estimator, it is very robust against outliers, but computationally expensive, so it is recommended only for small datasets.
+8. **SGD**: Efficient and powerful regression method. It requires careful hyperparameter tuning and is quite sensitive to feature scaling.
+9. **Perceptron**: Simple regression for large scale learning. It is not regularized, it updates the model on mistakes and it has relatively fast training times.
+10. **Passive-agressive**: Intended for use in large-scale learning with regularization.
 
 ## Clustering
 
