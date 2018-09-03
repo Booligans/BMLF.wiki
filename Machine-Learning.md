@@ -31,12 +31,12 @@ Regression or regression analysis is a set of statistical processes for estimati
 
 Clustering or cluster analysis solves the problem of grouping items in different sets such that objects in the same set are more similar (in a certain sense) between them than when compared to items from other sets. BMLF offers basic clustering functionality.
 
-1. **KMeans**:
-2. **Affinity**:
-3. **Mean Shift**:
-4. **Agglomerative**:
-5. **DBScan**:
-6. **Birch**:
+1. **KMeans**: General purpose clustering algorithm.
+2. **Affinity**: Intended for use when there aren't many samples but there are several clusters of different sizes.
+3. **Mean Shift**: Same use case as Affinity clustering.
+4. **Agglomerative**: Intended for use with several samples and clusters.
+5. **DBScan**: Intended for use with very large sample size and medium cluster number with different sizes.
+6. **Birch**: Intended for use with large datasets, mainly for outlier removal or data reduction purposes.
 
 ## Reduction
 
