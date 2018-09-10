@@ -42,6 +42,6 @@ Clustering or cluster analysis solves the problem of grouping items in different
 
 Data reduction consists of a series of techniques that allow a user to reduce the amount of data and/or features available to make ML models more efficient while minimizing information loss. Currently, BMLF only supports Principal Component Analysis (PCA) which reduces the amount of features and transforms linearly correlated data into a set of linearly incorrelated variables. The supported PCA models are
 
-1. **Automatic PCA**:
-2. **Incremental PCA**:
-3. **Kernel PCA**:
+1. **Automatic PCA**: Applies linear dimensionality reduction in order to reduce the number of features.
+2. **Incremental PCA**: Usually works as a more efficient PCA.
+3. **Kernel PCA**: Applies non-linear dimensionality reduction through the use of kernel functions.
